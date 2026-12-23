@@ -1,6 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "9.1",
-  "message": "FloatCalc v9.1 is live! Tap Update to install.",
-  "downloadUrl": "https://om2009tfu7.itch.io/floatcalc"
+  "versionCode": 9,
+  "versionName": "9.0",
+  "message": "FloatCalc v9.0 is live! Tap Update to install directly inside the app.",
+  "downloadUrl": "https://om2009tfu7.itch.io/floatcalc",
+  "apkUrl": "https://github.com/mani2009op/floatcalc-download/releases/download/v9.0/FloatCalc.apk"
 }
